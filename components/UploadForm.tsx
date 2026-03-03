@@ -190,7 +190,7 @@ const UploadForm = () => {
                   </div>
                   <p className="font-medium text-[#663820]">{coverImage.name}</p>
                   <p className="text-sm text-[#999]">
-                    {(coverImage.size / 1024 / 1024).toFixed(2)} MB
+                    {(coverImage.size).toFixed(2)} MB
                   </p>
                 </div>
                 <button
